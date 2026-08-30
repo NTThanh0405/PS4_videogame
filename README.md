@@ -35,7 +35,11 @@ Các thể loại này có quy mô thị trường nhỏ hơn nhưng vẫn có t
 
 
 ---
-![image alt](https://github.com/NTThanh0405/PS4_videogame/blob/560004f20584bfdf0d215f2347f74e6334fa8461/image/total%20global.png)![image alt](https://github.com/NTThanh0405/PS4_videogame/blob/560004f20584bfdf0d215f2347f74e6334fa8461/image/total%20global.png)
+<p align="center">
+  <img src="https://github.com/NTThanh0405/PS4_videogame/blob/560004f20584bfdf0d215f2347f74e6334fa8461/image/total%20global.png" width="48%">
+  <img src="https://github.com/NTThanh0405/PS4_videogame/blob/560004f20584bfdf0d215f2347f74e6334fa8461/image/total%20global.png" width="48%">
+</p>
+![image alt](https://github.com/NTThanh0405/PS4_videogame/blob/560004f20584bfdf0d215f2347f74e6334fa8461/image/total%20global.png)
 ### Hình 2. Phân tích Tương quan Doanh số Bắc Mỹ & Châu Âu
 
 #### 📈 Overall Pattern
