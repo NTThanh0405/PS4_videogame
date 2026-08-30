@@ -178,25 +178,7 @@ Từ 6 biểu đồ trên, có thể rút ra một số kết luận chính:
 
 ## 🗄️ SQL Business Analysis
 
-### 1. 🌎 Regional Market Analysis
-
-#### Key Findings
-
-- **Xbox One:** Phụ thuộc khá lớn vào thị trường Bắc Mỹ, với khoảng **60.5% tổng doanh số đến từ NA**.
-- **PS4:** Có mức độ phân bổ doanh số cân bằng hơn, trong đó **EU đóng góp khoảng 43.2%** và **Japan khoảng 5.8%**, cao hơn đáng kể so với Xbox One (**0.2%**).
-
-#### 💡 Business Insight
-
-PS4 có lợi thế rõ rệt về độ phủ tại các thị trường quốc tế, đặc biệt là **Europe và Japan**, trong khi Xbox One có mức độ phụ thuộc cao hơn vào thị trường Bắc Mỹ.
-
-Điều này cho thấy **regional preference** là một yếu tố quan trọng khi đánh giá hiệu suất của từng platform.
-
-
----
-
-### 2. 🎮 Cross-Platform Performance – Head-to-Head Comparison
-
-#### Key Findings
+### 1. 🎮 Cross-Platform Performance
 
 | Game | PS4 Sales | Xbox One Sales | PS4 / Xbox One |
 |---|---:|---:|---:|
@@ -205,29 +187,23 @@ PS4 có lợi thế rõ rệt về độ phủ tại các thị trường quốc
 | Red Dead Redemption 2 | 13.94M | 5.77M | 2.42x |
 | FIFA 18 | 11.80M | 3.14M | 3.76x |
 
-#### 💡 Business Insights
+**Key Insights:**
 
-**PS4 consistently outperforms Xbox One:**  
-Trong các tựa game AAA đa nền tảng được phân tích, PS4 đều đạt doanh số cao hơn Xbox One, với tỷ lệ dao động từ **2.05x đến 3.76x**.
+- **PS4 consistently outperforms Xbox One:** PS4 đạt doanh số cao hơn Xbox One ở tất cả các tựa game AAA được phân tích, với tỷ lệ từ **2.05x đến 3.76x**.
+- **FIFA 18 có khoảng cách lớn nhất:** Doanh số PS4 cao gấp **3.76 lần** Xbox One.
+- **Shooter có khoảng cách thấp hơn:** Các tựa game như Call of Duty cho thấy Xbox One vẫn có khả năng cạnh tranh tốt hơn trong nhóm FPS.
 
-**Sports shows the largest gap:**  
-FIFA 18 có mức chênh lệch lớn nhất, khi doanh số trên PS4 cao gấp **3.76 lần** Xbox One. Điều này có thể phản ánh sự khác biệt về thị trường và nhóm khách hàng giữa hai nền tảng.
-
-**Shooter shows a relatively smaller gap:**  
-Các tựa game thuộc nhóm Shooter như Call of Duty có khoảng cách giữa hai nền tảng thấp hơn so với FIFA 18, cho thấy Xbox One vẫn có khả năng cạnh tranh tốt hơn trong nhóm game FPS.
-
-#### 🎯 Commercial Takeaway
-
-PS4 cho thấy **competitive advantage** rõ rệt trong các tựa game AAA đa nền tảng. Tuy nhiên, mức độ chênh lệch thay đổi theo **Genre và từng tựa game**, do đó publisher nên đánh giá hiệu suất theo từng phân khúc thay vì áp dụng một kết luận chung cho tất cả sản phẩm.
+**Commercial Takeaway:**  
+PS4 cho thấy lợi thế thương mại rõ rệt trong các tựa game AAA đa nền tảng, nhưng mức độ chênh lệch thay đổi theo từng genre và franchise.
 
 
 ---
 
-### 3. 🏆 Top Games by Platform – DENSE_RANK()
+### 2. 🏆 Top Games by Platform – DENSE_RANK()
 
-Sử dụng **Window Function `DENSE_RANK()`** để xác định các tựa game có doanh số cao nhất trên từng platform.
+Sử dụng **`DENSE_RANK()`** để xác định Top 5 tựa game có doanh số cao nhất trên từng platform.
 
-#### Top 5 – PS4
+#### PS4
 
 | Rank | Game | Sales | Share |
 |---:|---|---:|---:|
@@ -237,7 +213,7 @@ Sử dụng **Window Function `DENSE_RANK()`** để xác định các tựa gam
 | 4 | Call of Duty: WWII | 13.40M | 2.25% |
 | 5 | FIFA 18 | 11.80M | 1.98% |
 
-#### Top 5 – Xbox One
+#### Xbox One
 
 | Rank | Game | Sales | Share |
 |---:|---|---:|---:|
@@ -247,32 +223,16 @@ Sử dụng **Window Function `DENSE_RANK()`** để xác định các tựa gam
 | 4 | Red Dead Redemption 2 | 5.77M | 2.14% |
 | 5 | Minecraft | 5.43M | 2.02% |
 
-#### 💡 Business Insights
+**Key Insights:**
 
-**High similarity in Top Games:**  
-4 trong 5 tựa game đứng đầu trên hai nền tảng là giống nhau: **GTA V, Call of Duty: Black Ops 3, Red Dead Redemption 2 và Call of Duty: WWII**.
-
-Điều này cho thấy các **AAA franchises** có khả năng tạo ra nhu cầu lớn trên nhiều platform.
-
-**Revenue Concentration:**  
-GTA V là tựa game bán chạy nhất trên cả hai nền tảng và đóng góp khoảng **3.24–3.26%** tổng doanh số của từng platform.
-
-**Platform-specific difference:**  
-PS4 có **FIFA 18** trong Top 5, trong khi Xbox One có **Minecraft**, cho thấy sự khác biệt nhất định trong thị hiếu người dùng giữa hai nền tảng.
+- **High similarity in Top Games:** 4/5 tựa game Top 5 trên hai nền tảng là giống nhau: **GTA V, Call of Duty: Black Ops 3, Red Dead Redemption 2 và Call of Duty: WWII**.
+- **GTA V dẫn đầu cả hai platform**, đóng góp khoảng **3.24–3.26%** tổng doanh số của từng platform.
+- **Platform-specific difference:** PS4 có FIFA 18 trong Top 5, trong khi Xbox One có Minecraft.
 
 
 ---
 
-### 4. 🏢 Publisher Portfolio & Concentration Analysis
-
-Phân tích danh mục sản phẩm của các publisher dựa trên:
-
-- **Number of Games**
-- **Total Sales**
-- **Average Sales per Game**
-- **Top Game Contribution**
-
-#### Key Findings
+### 3. 🏢 Publisher Portfolio & Concentration Analysis
 
 | Publisher | Games | Total Sales | Avg. Sales/Game | Top Game Contribution |
 |---|---:|---:|---:|---:|
@@ -282,29 +242,17 @@ Phân tích danh mục sản phẩm của các publisher dựa trên:
 | EA Sports | 19 | 70.24M | 1.85M | 16.80% |
 | Sony Interactive Entertainment | 47 | 54.85M | 1.17M | 18.83% |
 
-#### 💡 Business Insights
+**Key Insights:**
 
-**Activision & EA – High Product Efficiency:**  
-Activision đạt tổng doanh số cao nhất với **110.46M**, trong khi EA có **Average Sales/Game cao nhất ở mức 1.98M** trong nhóm được phân tích.
-
-Điều này cho thấy hai publisher có khả năng tạo ra nhiều sản phẩm có hiệu suất thương mại tương đối cao.
-
-**Ubisoft – Large Portfolio Strategy:**  
-Ubisoft sở hữu số lượng game lớn nhất (**49 titles**) nhưng Average Sales/Game chỉ đạt **1.01M**.
-
-Bù lại, tỷ trọng doanh số phụ thuộc vào top game chỉ khoảng **4.82%**, cho thấy danh mục sản phẩm được phân bổ tương đối rộng và ít phụ thuộc vào một tựa game duy nhất.
-
-**Sony – Higher Revenue Concentration:**  
-Sony Interactive Entertainment có mức độ phụ thuộc vào top game cao nhất trong nhóm, khoảng **18.83%**.
-
-Điều này cho thấy một số **flagship / first-party titles** đóng vai trò quan trọng trong tổng doanh số của publisher.
+- **Activision** đạt tổng doanh số cao nhất với **110.46M**.
+- **Electronic Arts** có Average Sales/Game cao nhất trong nhóm, đạt **1.98M/game**.
+- **Ubisoft** sở hữu portfolio lớn nhất (**49 titles**) nhưng Average Sales/Game thấp hơn (**1.01M**), đồng thời mức độ phụ thuộc vào top game thấp (**4.82%**).
+- **Sony Interactive Entertainment** có mức độ tập trung doanh số cao nhất, với Top Game Contribution đạt **18.83%**.
 
 
 ---
 
-### 5. 📈 Sales Trend by Release Year – Time-Series Analysis
-
-#### Key Findings
+### 4. 📈 Sales Trend by Release Year
 
 | Year | PS4 Sales | YoY Growth | Xbox One Sales | YoY Growth |
 |---:|---:|---:|---:|---:|
@@ -312,33 +260,21 @@ Sony Interactive Entertainment có mức độ phụ thuộc vào top game cao n
 | 2015 | 133.99M | +15.7% | 68.61M | +10.5% |
 | 2016 | 135.72M | +1.3% | 57.37M | -16.4% |
 
-#### 💡 Business Insights
+**Key Insights:**
 
-**2014–2015: Growth Phase**
+- **2014–2015:** Cả hai platform đều ghi nhận mức tăng trưởng mạnh sau khi ra mắt cuối năm 2013.
+- **2016:** PS4 đạt đỉnh doanh số khoảng **135.72M**, trong khi Xbox One giảm **16.4% YoY** xuống **57.37M**.
+- PS4 duy trì đà tăng trưởng tốt hơn Xbox One trong giai đoạn **2014–2016**.
 
-Cả PS4 và Xbox One đều ghi nhận mức tăng trưởng mạnh trong giai đoạn đầu sau khi ra mắt cuối năm 2013.
-
-PS4 tăng **302.8%** trong năm 2014, trong khi Xbox One tăng **210.1%**.
-
-**2016: Divergence Point**
-
-Năm 2016 là điểm bắt đầu phân hóa rõ rệt:
-
-- **PS4:** đạt mức doanh số cao nhất khoảng **135.72M**.
-- **Xbox One:** giảm xuống **57.37M**, tương đương **-16.4% YoY**.
-
-#### 🎯 Commercial Takeaway
-
-Dữ liệu cho thấy **PS4 duy trì momentum tốt hơn Xbox One** trong giai đoạn phát triển của thế hệ console này.
-
-Khi đánh giá platform, cần xem xét **lifecycle, release timing và YoY growth** thay vì chỉ nhìn vào tổng doanh số.
+**Commercial Takeaway:**  
+Platform performance cần được đánh giá cùng với **lifecycle, release timing và YoY growth**, thay vì chỉ dựa vào tổng doanh số.
 
 
 ---
 
-### 6. 🎯 Sales Tier Segmentation – ABC Analysis
+### 5. 🎯 Sales Tier Segmentation – ABC Analysis
 
-Các tựa game được phân thành 3 nhóm dựa trên doanh số:
+Các tựa game được phân thành:
 
 - **Blockbuster:** > 5M copies
 - **Hit:** 1M–5M copies
@@ -346,7 +282,7 @@ Các tựa game được phân thành 3 nhóm dựa trên doanh số:
 
 #### PS4
 
-| Tier | Number of Games | % Games | Sales | % Total Sales |
+| Tier | Games | % Games | Sales | % Total Sales |
 |---|---:|---:|---:|---:|
 | Blockbuster | 23 | 2.2% | 204.96M | 34.4% |
 | Hit | 121 | 11.7% | 273.06M | 45.8% |
@@ -354,48 +290,32 @@ Các tựa game được phân thành 3 nhóm dựa trên doanh số:
 
 #### Xbox One
 
-| Tier | Number of Games | % Games | Sales | % Total Sales |
+| Tier | Games | % Games | Sales | % Total Sales |
 |---|---:|---:|---:|---:|
 | Blockbuster | 8 | 1.3% | 48.90M | 18.2% |
 | Hit | 66 | 10.8% | 141.18M | 52.5% |
 | Average & Niche | 539 | 87.9% | 78.95M | 29.3% |
 
-#### 💡 Business Insights
+**Key Insights:**
 
-**1. Revenue is concentrated in Blockbuster & Hit titles**
+- **PS4:** Chỉ **13.9% số lượng game** thuộc nhóm Blockbuster + Hit nhưng tạo ra **80.2% tổng doanh số**.
+- **Xbox One:** **12.1% số lượng game** tạo ra **70.7% tổng doanh số**.
+- PS4 có **23 Blockbuster titles**, cao hơn đáng kể so với **8 titles** của Xbox One.
+- Trên Xbox One, nhóm **Hit (1M–5M)** đóng góp tới **52.5% tổng doanh số**.
 
-Trên PS4, chỉ **13.9% số lượng game** thuộc nhóm Blockbuster + Hit nhưng tạo ra khoảng **80.2% tổng doanh số**.
-
-Trên Xbox One, **12.1% số lượng game** tạo ra khoảng **70.7% tổng doanh số**.
-
-Điều này cho thấy thị trường game có đặc điểm **high revenue concentration**, trong đó một nhóm nhỏ sản phẩm đóng góp phần lớn doanh số.
-
-**2. PS4 has a stronger Blockbuster segment**
-
-PS4 có **23 tựa game đạt trên 5M bản**, cao hơn đáng kể so với **8 tựa game trên Xbox One**.
-
-Đây là một trong những yếu tố giúp giải thích sự khác biệt về tổng doanh số giữa hai platform.
-
-**3. Hit titles are important on Xbox One**
-
-Mặc dù Xbox One có ít Blockbuster hơn, nhóm **Hit (1M–5M)** vẫn đóng góp tới **52.5% tổng doanh số**.
-
-Điều này cho thấy doanh thu của Xbox One không chỉ phụ thuộc vào một số ít blockbuster mà còn đến từ một nhóm tương đối lớn các sản phẩm có hiệu suất tốt.
+**Commercial Takeaway:**  
+Doanh số tập trung mạnh vào một tỷ lệ nhỏ các tựa game thành công, cho thấy đặc điểm **high revenue concentration** của thị trường game.
 
 
 ---
 
 ## 🎯 Overall SQL Insights
 
-Từ các phân tích SQL, có thể rút ra các kết luận chính:
-
-1. **PS4 có lợi thế thương mại rõ rệt** so với Xbox One về tổng doanh số và số lượng blockbuster.
-2. **North America là thị trường quan trọng đối với Xbox One**, trong khi PS4 có độ phủ quốc tế cân bằng hơn.
-3. Các **AAA franchises** như GTA, Call of Duty và Red Dead Redemption có hiệu suất mạnh trên cả hai nền tảng.
-4. **Publisher performance không chỉ phụ thuộc vào Total Sales** mà còn cần đánh giá Average Sales/Game và Revenue Concentration.
-5. **PS4 duy trì tăng trưởng tốt hơn** trong giai đoạn 2014–2016, trong khi Xbox One bắt đầu suy giảm từ năm 2016.
-6. Thị trường có đặc điểm **Hit-Driven / Revenue Concentration**, khi một tỷ lệ nhỏ tựa game đóng góp phần lớn tổng doanh số.
-7. **Genre, Platform và Region** là ba yếu tố quan trọng cần được xem xét đồng thời khi đánh giá tiềm năng thương mại của một tựa game.
+1. **PS4 có lợi thế thương mại rõ rệt** so với Xbox One trong các tựa game AAA đa nền tảng.
+2. Các **AAA franchises** như GTA, Call of Duty và Red Dead Redemption có hiệu suất mạnh trên cả hai platform.
+3. Hiệu suất publisher nên được đánh giá qua **Total Sales, Average Sales/Game và Revenue Concentration**.
+4. **PS4 duy trì tăng trưởng tốt hơn** Xbox One trong giai đoạn 2014–2016.
+5. Chỉ một tỷ lệ nhỏ tựa game tạo ra phần lớn doanh số, thể hiện đặc điểm **Hit-Driven Market**.
 
 ### 🧠 Key Business Takeaway
 
