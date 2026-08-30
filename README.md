@@ -1,5 +1,5 @@
 ## 📊 Key Insights
-
+![image alt](https://github.com/NTThanh0405/PS4_videogame/blob/33fc87b0c0dc5f91b5ee14a3763e843f81dc69f6/image/top%2010%20game.png)
 ### Hình 1. Phân tích Thị phần & Nhóm Thể loại Chủ lực
 
 #### 🏆 Top 3 Genres – Nhóm thể loại thống trị
