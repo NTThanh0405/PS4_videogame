@@ -35,11 +35,7 @@ Các thể loại này có quy mô thị trường nhỏ hơn nhưng vẫn có t
 
 
 ---
-<p align="center">
-  <img src="https://github.com/NTThanh0405/PS4_videogame/blob/560004f20584bfdf0d215f2347f74e6334fa8461/image/total%20global.png" width="48%">
-  <img src="https://github.com/NTThanh0405/PS4_videogame/blob/560004f20584bfdf0d215f2347f74e6334fa8461/image/total%20global.png" width="48%">
-</p>
-![image alt](https://github.com/NTThanh0405/PS4_videogame/blob/560004f20584bfdf0d215f2347f74e6334fa8461/image/total%20global.png)
+![image alt](https://github.com/NTThanh0405/PS4_videogame/blob/33fc87b0c0dc5f91b5ee14a3763e843f81dc69f6/image/top%2010%20game.png)
 ### Hình 2. Phân tích Tương quan Doanh số Bắc Mỹ & Châu Âu
 
 #### 📈 Overall Pattern
@@ -61,6 +57,10 @@ Hiệu suất game phụ thuộc không chỉ vào sản phẩm mà còn vào **
 
 
 ---
+<p align="center">
+  <img src="https://github.com/NTThanh0405/PS4_videogame/blob/94aee600b9a72b0b0d204c2327c563c1e56f4644/image/scatter%20plot.png" width="48%">
+  <img src="https://github.com/NTThanh0405/PS4_videogame/blob/94aee600b9a72b0b0d204c2327c563c1e56f4644/image/bar%20plot.png" width="48%">
+</p>
 
 ### Hình 3. Phân tích Doanh số Trung bình & Độ biến động theo Genre
 
