@@ -92,6 +92,7 @@ thay vì chỉ sử dụng tổng doanh số.
 
 
 ---
+![image alt](https://github.com/NTThanh0405/PS4_videogame/blob/7b216f3515bb583d2a0dfa7c286fa567c5b16d1c/image/violin%20plot.png)
 
 ### Hình 4. Phân tích Phân phối Doanh số theo Platform – Violin Plot
 
@@ -113,6 +114,7 @@ Một số nền tảng như **PS4 và X360** cho thấy phân phối doanh số
 
 
 ---
+![image alt](https://github.com/NTThanh0405/PS4_videogame/blob/7b216f3515bb583d2a0dfa7c286fa567c5b16d1c/image/strip%20plot.png)
 
 ### Hình 5. Phân tích Phân phối Doanh số theo Genre – Strip Plot
 
@@ -139,6 +141,7 @@ Với các genre có quy mô thị trường nhỏ hơn, chiến lược phù h�
 
 
 ---
+![image alt](https://github.com/NTThanh0405/PS4_videogame/blob/7b216f3515bb583d2a0dfa7c286fa567c5b16d1c/image/joint%20plot.png)
 
 ### Hình 6. Phân tích Tương quan NA Sales & EU Sales
 
