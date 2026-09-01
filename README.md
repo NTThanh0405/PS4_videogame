@@ -1,3 +1,18 @@
+# 🎮 Video Game Sales Analysis & Hit Prediction
+
+## 1. Tổng quan dự án
+
+Dự án này phân tích dữ liệu doanh số game toàn cầu nhằm trả lời hai câu hỏi chính:
+
+1. Những yếu tố nào ảnh hưởng đến doanh số của một tựa game?
+2. Làm thế nào để dự đoán khả năng một game đạt mức **Hit** (doanh số ≥ 1 triệu bản)?
+
+Dự án bao gồm 3 phần chính:
+
+- **Exploratory Data Analysis (EDA) & Visualization**: Phân tích thị phần thể loại, tương quan doanh số theo khu vực, hiệu suất theo nền tảng và mức độ biến động doanh số.
+- **SQL Business Analysis**: Sử dụng SQL để phân tích hiệu suất cross-platform, xếp hạng top game và đánh giá portfolio của các nhà phát hành.
+- **Machine Learning**: Xây dựng mô hình **Random Forest** để dự đoán khả năng một game đạt mức Hit dựa trên các đặc trưng như thể loại, nhà phát hành, nền tảng và mức độ hype trước ra mắt.
+
 ## 📊 Key Insights
 ![image alt](https://github.com/NTThanh0405/PS4_videogame/blob/33fc87b0c0dc5f91b5ee14a3763e843f81dc69f6/image/top%2010%20game.png)
 ### Hình 1. Phân tích Thị phần & Nhóm Thể loại Chủ lực
