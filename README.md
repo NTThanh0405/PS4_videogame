@@ -327,3 +327,60 @@ Doanh số tập trung mạnh vào một tỷ lệ nhỏ các tựa game thành 
 ### 🧠 Key Business Takeaway
 
 > **Game sales are highly concentrated around successful genres, platforms, franchises, and blockbuster titles. Therefore, a data-driven publishing strategy should evaluate not only market size, but also product efficiency, revenue concentration, regional performance, and platform lifecycle.**
+
+# 🎮 Dự đoán Game Hit bằng Random Forest
+
+## 1. Tổng quan dự án
+
+Dự án này xây dựng một mô hình máy học để dự đoán xem một tựa game có đạt mức **Hit** (doanh số toàn cầu ≥ 1 triệu bản) hay không.
+
+Mô hình được huấn luyện trên dữ liệu doanh số game năm 2016 và sử dụng thuật toán **Random Forest Classifier**.
+
+## 2. Vấn đề cần giải quyết
+
+- Làm thế nào để ước lượng khả năng thành công của một game trước khi ra mắt?
+- Những yếu tố nào ảnh hưởng nhiều nhất đến doanh số của game?
+
+## 3. Dữ liệu
+
+- Nguồn dữ liệu: Video Game Sales 2016
+- Số lượng quan sát: **16.719 game**
+- Các thông tin chính: tên game, nền tảng, thể loại, nhà phát hành, doanh số theo khu vực, điểm đánh giá từ critic và người chơi…
+
+## 4. Các bước thực hiện
+
+### 4.1. Feature Engineering
+- Tạo biến `Is_Franchise`: kiểm tra game có thuộc series lớn hay không (Mario, Call of Duty, GTA, FIFA…).
+- Tạo biến `Pre_Launch_Hype_Score`: điểm số thể hiện mức độ quan tâm trước khi game ra mắt (giả lập).
+- Gom nhóm nhà phát hành: giữ lại Top 20 publisher, các publisher còn lại gộp thành nhóm “Other”.
+
+### 4.2. Xây dựng mô hình
+- Sử dụng **Random Forest Classifier**.
+- Áp dụng `class_weight='balanced'` để xử lý tình trạng mất cân bằng giữa lớp Hit và Non-Hit.
+- Xây dựng Pipeline kết hợp tiền xử lý dữ liệu và mô hình.
+
+### 4.3. Đánh giá mô hình
+- Các chỉ số: Accuracy, Precision, Recall.
+- Confusion Matrix.
+- Feature Importance để xem đặc trưng nào quan trọng nhất.
+
+## 5. Kết quả chính
+
+- Mô hình hoạt động ổn định sau khi điều chỉnh ngưỡng phân loại.
+- Các đặc trưng có ảnh hưởng lớn nhất đến khả năng đạt Hit gồm:
+  - `Pre_Launch_Hype_Score`
+  - `Is_Franchise`
+  - Nhà phát hành (Publisher)
+
+![Confusion Matrix](images/confusion_matrix.png)
+
+![Feature Importance](images/feature_importance.png)
+
+## 6. Cách chạy dự án
+
+```bash
+# Cài đặt thư viện cần thiết
+pip install -r requirements.txt
+
+# Mở notebook
+jupyter notebook notebooks/Predict_videogame.ipynb
